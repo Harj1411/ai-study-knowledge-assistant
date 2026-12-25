@@ -1,0 +1,171 @@
+[
+  {
+    "id": "Q01",
+    "category": "Direct",
+    "question": "Who created Python and in what year was it first released?",
+    "expected_keywords": ["guido van rossum", "1991"],
+    "expected_sources": ["01_python_programming_notes.pdf, Page 1"],
+    "should_refuse": false
+  },
+  {
+    "id": "Q02",
+    "category": "Direct",
+    "question": "What is the average lookup time complexity of a Python dictionary key lookup?",
+    "expected_keywords": ["o(1)", "lookup"],
+    "expected_sources": ["01_python_programming_notes.pdf, Page 2"],
+    "should_refuse": false
+  },
+  {
+    "id": "Q03",
+    "category": "Direct",
+    "question": "How do you avoid mutable default arguments in Python functions?",
+    "expected_keywords": ["none", "mutable default"],
+    "expected_sources": ["01_python_programming_notes.pdf, Page 3"],
+    "should_refuse": false
+  },
+  {
+    "id": "Q04",
+    "category": "Direct",
+    "question": "When does the finally block execute in Python exception handling?",
+    "expected_keywords": ["finally", "regardless"],
+    "expected_sources": ["01_python_programming_notes.pdf, Page 4"],
+    "should_refuse": false
+  },
+  {
+    "id": "Q05",
+    "category": "Direct",
+    "question": "In supervised learning, what is the difference between classification and regression?",
+    "expected_keywords": ["discrete", "continuous"],
+    "expected_sources": ["02_machine_learning_fundamentals.pdf, Page 1"],
+    "should_refuse": false
+  },
+  {
+    "id": "Q06",
+    "category": "Direct",
+    "question": "How does L1 regularization (Lasso) differ from L2 regularization (Ridge)?",
+    "expected_keywords": ["absolute", "squared"],
+    "expected_sources": ["02_machine_learning_fundamentals.pdf, Page 2"],
+    "should_refuse": false
+  },
+  {
+    "id": "Q07",
+    "category": "Direct",
+    "question": "What is the formula for the F1 score?",
+    "expected_keywords": ["harmonic mean", "precision", "recall"],
+    "expected_sources": ["02_machine_learning_fundamentals.pdf, Page 3"],
+    "should_refuse": false
+  },
+  {
+    "id": "Q08",
+    "category": "Direct",
+    "question": "How does backpropagation compute gradients in a neural network?",
+    "expected_keywords": ["chain rule", "backward"],
+    "expected_sources": ["02_machine_learning_fundamentals.pdf, Page 4"],
+    "should_refuse": false
+  },
+  {
+    "id": "Q09",
+    "category": "Direct",
+    "question": "What is the difference between WHERE and HAVING in SQL queries?",
+    "expected_keywords": ["where", "having", "group by"],
+    "expected_sources": ["03_database_systems_and_sql.pdf, Page 2"],
+    "should_refuse": false
+  },
+  {
+    "id": "Q10",
+    "category": "Direct",
+    "question": "What are the four ACID properties of reliable database transactions?",
+    "expected_keywords": ["atomicity", "consistency", "isolation", "durability"],
+    "expected_sources": ["03_database_systems_and_sql.pdf, Page 4"],
+    "should_refuse": false
+  },
+  {
+    "id": "Q11",
+    "category": "Multi-Passage",
+    "question": "How do Python's error handling blocks and context managers work together when reading files safely?",
+    "expected_keywords": ["try", "context manager", "with", "closed"],
+    "expected_sources": ["01_python_programming_notes.pdf, Page 4"],
+    "should_refuse": false
+  },
+  {
+    "id": "Q12",
+    "category": "Multi-Passage",
+    "question": "How can Python's built-in data structures like lists and dictionaries be contrasted with relational database tables and primary keys?",
+    "expected_keywords": ["dictionary", "primary key"],
+    "expected_sources": [
+      "01_python_programming_notes.pdf, Page 2",
+      "03_database_systems_and_sql.pdf, Page 1"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "Q13",
+    "category": "Multi-Passage",
+    "question": "What strategies reduce overfitting in machine learning models, including regularization and neural network techniques?",
+    "expected_keywords": ["regularization", "dropout", "early stopping"],
+    "expected_sources": ["02_machine_learning_fundamentals.pdf, Page 2"],
+    "should_refuse": false
+  },
+  {
+    "id": "Q14",
+    "category": "Multi-Passage",
+    "question": "How do normalization forms (1NF, 2NF, 3NF) and ACID constraints jointly protect database consistency and eliminate anomalies?",
+    "expected_keywords": ["atomic", "transitive", "consistency"],
+    "expected_sources": [
+      "03_database_systems_and_sql.pdf, Page 3",
+      "03_database_systems_and_sql.pdf, Page 4"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "Q15",
+    "category": "Multi-Passage",
+    "question": "Why are gradient descent learning rate choices and evaluation metrics like MSE, RMSE, or recall important when training and assessing machine learning models?",
+    "expected_keywords": ["learning rate", "recall"],
+    "expected_sources": [
+      "02_machine_learning_fundamentals.pdf, Page 3",
+      "02_machine_learning_fundamentals.pdf, Page 4"
+    ],
+    "should_refuse": false
+  },
+  {
+    "id": "Q16",
+    "category": "Absent",
+    "question": "What is the boiling point of liquid nitrogen in Kelvin?",
+    "expected_keywords": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "Q17",
+    "category": "Absent",
+    "question": "Who won the FIFA World Cup final in 2022 and what was the score?",
+    "expected_keywords": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "Q18",
+    "category": "Absent",
+    "question": "How do you configure a Kubernetes Ingress controller with TLS certificates?",
+    "expected_keywords": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "Q19",
+    "category": "Absent",
+    "question": "What are the symptoms and recommended treatments for vitamin D deficiency?",
+    "expected_keywords": [],
+    "expected_sources": [],
+    "should_refuse": true
+  },
+  {
+    "id": "Q20",
+    "category": "Absent",
+    "question": "What was the closing stock price of Apple Inc. on January 5, 2025?",
+    "expected_keywords": [],
+    "expected_sources": [],
+    "should_refuse": true
+  }
+]
